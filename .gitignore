@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+data/raw/
+data/processed/
+.vscode/
+.DS_Store
+Thumbs.db
